@@ -1,0 +1,1 @@
+![AirBnb_database_schema](file:///Users/austinhall/Downloads/mod4_project_docs/airbnb/airbnb-db-schema.png)
